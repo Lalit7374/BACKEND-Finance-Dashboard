@@ -1,6 +1,11 @@
-# Finance Dashboard Backend
+# 💰 Finance Dashboard API
 
-Role-based finance API · **Express + MongoDB + JWT**
+**Live Docs:** https://backend-finance-dashboard-7dyj.onrender.com/
+**Version:** v1.0
+
+A role-based financial records backend built with **Node.js, Express, and MongoDB**.
+Supports authentication, access control, financial tracking, and analytics.
+
 
 ---
 
